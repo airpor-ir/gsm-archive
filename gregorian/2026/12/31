@@ -13,15 +13,15 @@
       "flight_type": null,
       "scheduled": "2026-12-31T09:20:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T09:33:27",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به موقع"
+        "en": "Arrived",
+        "fa": "به زمين نشست"
       },
       "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "به موقع"
+        "en": "Landed",
+        "fa": "به زمين نشست"
       },
       "belt": null,
       "board_registration": null,
@@ -29,7 +29,37 @@
       "first_seen": "2026-12-30T20:46:57+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T09:42:30+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T09:33:27"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "به زمين نشست"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "به موقع"
+              },
+              {
+                "en": "Landed",
+                "fa": "به زمين نشست"
+              }
+            ]
+          }
+        }
+      ]
     },
     "226153": {
       "flight_number": "ISP1812",
@@ -79,13 +109,13 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "Check in Counter",
-        "fa": "مراجعه به کانتر"
+        "en": "Wait for transit",
+        "fa": "انجام امور بازرسي"
       },
       "remark": null,
       "board_status": {
-        "en": "Check in Counter",
-        "fa": "مراجعه به کانتر"
+        "en": "Wait for transit",
+        "fa": "انجام امور بازرسي"
       },
       "gate": null,
       "check_in_text": null,
@@ -117,6 +147,31 @@
               {
                 "en": "Check in Counter",
                 "fa": "مراجعه به کانتر"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T09:42:30+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "Check in Counter",
+                "fa": "مراجعه به کانتر"
+              },
+              {
+                "en": "Wait for transit",
+                "fa": "انجام امور بازرسي"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Check in Counter",
+                "fa": "مراجعه به کانتر"
+              },
+              {
+                "en": "Wait for transit",
+                "fa": "انجام امور بازرسي"
               }
             ]
           }
