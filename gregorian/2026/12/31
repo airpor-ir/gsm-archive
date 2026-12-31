@@ -109,13 +109,13 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "Wait for transit",
-        "fa": "انجام امور بازرسي"
+        "en": "Boarding",
+        "fa": "در حال مسافرگيري"
       },
       "remark": null,
       "board_status": {
-        "en": "Wait for transit",
-        "fa": "انجام امور بازرسي"
+        "en": "Boarding",
+        "fa": "در حال مسافرگيري"
       },
       "gate": null,
       "check_in_text": null,
@@ -172,6 +172,31 @@
               {
                 "en": "Wait for transit",
                 "fa": "انجام امور بازرسي"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T10:12:38+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "Wait for transit",
+                "fa": "انجام امور بازرسي"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال مسافرگيري"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Wait for transit",
+                "fa": "انجام امور بازرسي"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال مسافرگيري"
               }
             ]
           }
