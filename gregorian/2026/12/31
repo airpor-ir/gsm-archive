@@ -107,15 +107,15 @@
       "flight_type": null,
       "scheduled": "2026-12-31T10:05:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T10:32:42",
       "dispatch_status": {
-        "en": "Boarding",
-        "fa": "در حال مسافرگيري"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
       "remark": null,
       "board_status": {
-        "en": "Boarding",
-        "fa": "در حال مسافرگيري"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
       "gate": null,
       "check_in_text": null,
@@ -197,6 +197,35 @@
               {
                 "en": "Boarding",
                 "fa": "در حال مسافرگيري"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T10:42:34+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T10:32:42"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Boarding",
+                "fa": "در حال مسافرگيري"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Boarding",
+                "fa": "در حال مسافرگيري"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
               }
             ]
           }
