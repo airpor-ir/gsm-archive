@@ -1,0 +1,51 @@
+{
+  "arrivals": {
+    "226151": {
+      "flight_number": "QSM1240",
+      "registration": "EP-FQU",
+      "type": "RJ1H",
+      "icao24": "731a35",
+      "tracked_from": "2026-12-31T07:47:15+03:30",
+      "tracked_to": "2026-12-31T07:47:15+03:30",
+      "sources": [
+        "board THR",
+        "flightradar24"
+      ]
+    },
+    "226153": {
+      "flight_number": "ISP1812",
+      "registration": "EP-JIB",
+      "type": null,
+      "icao24": "732922",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "226152": {
+      "flight_number": "QSM1241",
+      "registration": "EP-FQU",
+      "type": null,
+      "icao24": "731a35",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "226154": {
+      "flight_number": "ISP1813",
+      "registration": "EP-JIB",
+      "type": null,
+      "icao24": "732922",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}

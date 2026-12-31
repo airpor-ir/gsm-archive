@@ -1,0 +1,51 @@
+{
+  "arrivals": {
+    "226147": {
+      "flight_number": "QSM1240",
+      "registration": "EP-FQI",
+      "type": "F100",
+      "icao24": "731a29",
+      "tracked_from": "2026-12-30T06:38:52+03:30",
+      "tracked_to": "2026-12-30T08:14:40+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "226149": {
+      "flight_number": "TBN6227",
+      "registration": "EP-THI",
+      "type": null,
+      "icao24": "735109",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "226148": {
+      "flight_number": "QSM1241",
+      "registration": "EP-FQI",
+      "type": "F100",
+      "icao24": "731a29",
+      "tracked_from": "2026-12-30T09:39:08+03:30",
+      "tracked_to": "2026-12-30T09:41:01+03:30",
+      "sources": [
+        "adsb.lol",
+        "board THR"
+      ]
+    },
+    "226150": {
+      "flight_number": "TBN6228",
+      "registration": "EP-THI",
+      "type": null,
+      "icao24": "735109",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
