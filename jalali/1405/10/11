@@ -309,13 +309,13 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "Check in Counter",
-        "fa": "مراجعه به کانتر"
+        "en": "Wait for transit",
+        "fa": "انجام امور بازرسي"
       },
       "remark": null,
       "board_status": {
-        "en": "Check in Counter",
-        "fa": "مراجعه به کانتر"
+        "en": "Wait for transit",
+        "fa": "انجام امور بازرسي"
       },
       "gate": null,
       "check_in_text": null,
@@ -372,6 +372,31 @@
               {
                 "en": "Check in Counter",
                 "fa": "مراجعه به کانتر"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T15:43:33+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "Check in Counter",
+                "fa": "مراجعه به کانتر"
+              },
+              {
+                "en": "Wait for transit",
+                "fa": "انجام امور بازرسي"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Check in Counter",
+                "fa": "مراجعه به کانتر"
+              },
+              {
+                "en": "Wait for transit",
+                "fa": "انجام امور بازرسي"
               }
             ]
           }
