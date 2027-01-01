@@ -76,13 +76,13 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به موقع"
+        "en": "Delay(Arrival Delay)",
+        "fa": "تاخير در ورود"
       },
       "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "به موقع"
+        "en": "Delay(Arrival Delay)",
+        "fa": "تاخير در ورود"
       },
       "belt": null,
       "board_registration": null,
@@ -90,7 +90,33 @@
       "first_seen": "2026-12-31T08:22:35+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T12:43:33+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به موقع"
+              },
+              {
+                "en": "Delay(Arrival Delay)",
+                "fa": "تاخير در ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "به موقع"
+              },
+              {
+                "en": "Delay(Arrival Delay)",
+                "fa": "تاخير در ورود"
+              }
+            ]
+          }
+        }
+      ]
     },
     "226157": {
       "flight_number": "QSM1240",
@@ -253,13 +279,13 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به موقع"
+        "en": "Delay(Wait For Annonce)",
+        "fa": "تاخير دارد ( منتظر اعلام )"
       },
       "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "به موقع"
+        "en": "Delay(Wait For Annonce)",
+        "fa": "تاخير دارد ( منتظر اعلام )"
       },
       "gate": null,
       "check_in_text": null,
@@ -269,7 +295,33 @@
       "first_seen": "2026-12-31T08:22:35+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T12:43:33+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به موقع"
+              },
+              {
+                "en": "Delay(Wait For Annonce)",
+                "fa": "تاخير دارد ( منتظر اعلام )"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "به موقع"
+              },
+              {
+                "en": "Delay(Wait For Annonce)",
+                "fa": "تاخير دارد ( منتظر اعلام )"
+              }
+            ]
+          }
+        }
+      ]
     },
     "226158": {
       "flight_number": "QSM1241",
