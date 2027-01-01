@@ -1,0 +1,50 @@
+{
+  "arrivals": {
+    "226155": {
+      "flight_number": "PYA2370",
+      "registration": "EP-PUO",
+      "type": null,
+      "icao24": "7342af",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "226159": {
+      "flight_number": "TBN6227",
+      "registration": "EP-THI",
+      "type": null,
+      "icao24": "735109",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "226157": {
+      "flight_number": "QSM1240",
+      "registration": "EP-FQU",
+      "type": null,
+      "icao24": "731a35",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "226156": {
+      "flight_number": "PYA2371",
+      "registration": "EP-PUO",
+      "type": null,
+      "icao24": "7342af",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
