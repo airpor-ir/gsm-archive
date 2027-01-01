@@ -13,15 +13,15 @@
       "flight_type": null,
       "scheduled": "2027-01-01T10:50:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T11:12:15",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به موقع"
+        "en": "Arrived",
+        "fa": "به زمين نشست"
       },
       "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "به موقع"
+        "en": "Landed",
+        "fa": "به زمين نشست"
       },
       "belt": null,
       "board_registration": null,
@@ -29,7 +29,37 @@
       "first_seen": "2026-12-31T08:22:35+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T11:33:57+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T11:12:15"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "به زمين نشست"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "به موقع"
+              },
+              {
+                "en": "Landed",
+                "fa": "به زمين نشست"
+              }
+            ]
+          }
+        }
+      ]
     },
     "226159": {
       "flight_number": "TBN6227",
@@ -110,13 +140,13 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "Check in Counter",
-        "fa": "مراجعه به کانتر"
+        "en": "Wait for transit",
+        "fa": "انجام امور بازرسي"
       },
       "remark": null,
       "board_status": {
-        "en": "Check in Counter",
-        "fa": "مراجعه به کانتر"
+        "en": "Wait for transit",
+        "fa": "انجام امور بازرسي"
       },
       "gate": null,
       "check_in_text": null,
@@ -148,6 +178,31 @@
               {
                 "en": "Check in Counter",
                 "fa": "مراجعه به کانتر"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T11:33:57+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "Check in Counter",
+                "fa": "مراجعه به کانتر"
+              },
+              {
+                "en": "Wait for transit",
+                "fa": "انجام امور بازرسي"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Check in Counter",
+                "fa": "مراجعه به کانتر"
+              },
+              {
+                "en": "Wait for transit",
+                "fa": "انجام امور بازرسي"
               }
             ]
           }
