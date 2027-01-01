@@ -83,15 +83,15 @@
       "flight_type": null,
       "scheduled": "2027-01-01T13:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T15:53:07",
       "dispatch_status": {
-        "en": "Delay(Arrival Delay)",
-        "fa": "تاخير در ورود"
+        "en": "Arrived",
+        "fa": "به زمين نشست"
       },
       "remark": null,
       "board_status": {
-        "en": "Delay(Arrival Delay)",
-        "fa": "تاخير در ورود"
+        "en": "Landed",
+        "fa": "به زمين نشست"
       },
       "belt": null,
       "board_registration": null,
@@ -121,6 +121,35 @@
               {
                 "en": "Delay(Arrival Delay)",
                 "fa": "تاخير در ورود"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T16:03:28+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T15:53:07"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delay(Arrival Delay)",
+                "fa": "تاخير در ورود"
+              },
+              {
+                "en": "Arrived",
+                "fa": "به زمين نشست"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Delay(Arrival Delay)",
+                "fa": "تاخير در ورود"
+              },
+              {
+                "en": "Landed",
+                "fa": "به زمين نشست"
               }
             ]
           }
@@ -445,13 +474,13 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "Wait for transit",
-        "fa": "انجام امور بازرسي"
+        "en": "Boarding",
+        "fa": "در حال مسافرگيري"
       },
       "remark": null,
       "board_status": {
-        "en": "Wait for transit",
-        "fa": "انجام امور بازرسي"
+        "en": "Boarding",
+        "fa": "در حال مسافرگيري"
       },
       "gate": null,
       "check_in_text": null,
@@ -508,6 +537,31 @@
               {
                 "en": "Wait for transit",
                 "fa": "انجام امور بازرسي"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T16:03:28+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "Wait for transit",
+                "fa": "انجام امور بازرسي"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال مسافرگيري"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Wait for transit",
+                "fa": "انجام امور بازرسي"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال مسافرگيري"
               }
             ]
           }
