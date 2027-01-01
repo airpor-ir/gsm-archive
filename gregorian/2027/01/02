@@ -96,6 +96,39 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "226164": {
+      "flight_number": "ATS6145",
+      "airline": {
+        "en": "Atlas air",
+        "fa": "اطلس"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2027-01-02T16:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به موقع"
+      },
+      "remark": null,
+      "board_status": {
+        "en": "On Time",
+        "fa": "به موقع"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2027-01-01T15:52:00+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   }
 }
