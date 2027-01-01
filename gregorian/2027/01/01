@@ -131,15 +131,15 @@
       "flight_type": null,
       "scheduled": "2027-01-01T15:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T15:23:11",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به موقع"
+        "en": "Arrived",
+        "fa": "به زمين نشست"
       },
       "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "به موقع"
+        "en": "Landed",
+        "fa": "به زمين نشست"
       },
       "belt": null,
       "board_registration": null,
@@ -147,7 +147,37 @@
       "first_seen": "2026-12-31T08:22:35+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T15:31:54+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T15:23:11"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "به زمين نشست"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "به موقع"
+              },
+              {
+                "en": "Landed",
+                "fa": "به زمين نشست"
+              }
+            ]
+          }
+        }
+      ]
     }
   },
   "departures": {
