@@ -110,13 +110,13 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به موقع"
+        "en": "Check in Counter",
+        "fa": "مراجعه به کانتر"
       },
       "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "به موقع"
+        "en": "Check in Counter",
+        "fa": "مراجعه به کانتر"
       },
       "gate": null,
       "check_in_text": null,
@@ -126,7 +126,33 @@
       "first_seen": "2026-12-31T08:22:35+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T11:13:49+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به موقع"
+              },
+              {
+                "en": "Check in Counter",
+                "fa": "مراجعه به کانتر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "به موقع"
+              },
+              {
+                "en": "Check in Counter",
+                "fa": "مراجعه به کانتر"
+              }
+            ]
+          }
+        }
+      ]
     },
     "226160": {
       "flight_number": "TBN6228",
