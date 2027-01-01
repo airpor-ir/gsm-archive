@@ -138,15 +138,15 @@
       "flight_type": null,
       "scheduled": "2027-01-01T11:50:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T12:09:09",
       "dispatch_status": {
-        "en": "Wait for transit",
-        "fa": "انجام امور بازرسي"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
       "remark": null,
       "board_status": {
-        "en": "Wait for transit",
-        "fa": "انجام امور بازرسي"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
       "gate": null,
       "check_in_text": null,
@@ -203,6 +203,35 @@
               {
                 "en": "Wait for transit",
                 "fa": "انجام امور بازرسي"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T12:33:36+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T12:09:09"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Wait for transit",
+                "fa": "انجام امور بازرسي"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Wait for transit",
+                "fa": "انجام امور بازرسي"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
               }
             ]
           }
