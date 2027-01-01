@@ -279,13 +279,13 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "Delay(Wait For Annonce)",
-        "fa": "تاخير دارد ( منتظر اعلام )"
+        "en": "Check in Counter",
+        "fa": "مراجعه به کانتر"
       },
       "remark": null,
       "board_status": {
-        "en": "Delay(Wait For Annonce)",
-        "fa": "تاخير دارد ( منتظر اعلام )"
+        "en": "Check in Counter",
+        "fa": "مراجعه به کانتر"
       },
       "gate": null,
       "check_in_text": null,
@@ -317,6 +317,31 @@
               {
                 "en": "Delay(Wait For Annonce)",
                 "fa": "تاخير دارد ( منتظر اعلام )"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T14:33:33+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "Delay(Wait For Annonce)",
+                "fa": "تاخير دارد ( منتظر اعلام )"
+              },
+              {
+                "en": "Check in Counter",
+                "fa": "مراجعه به کانتر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Delay(Wait For Annonce)",
+                "fa": "تاخير دارد ( منتظر اعلام )"
+              },
+              {
+                "en": "Check in Counter",
+                "fa": "مراجعه به کانتر"
               }
             ]
           }
