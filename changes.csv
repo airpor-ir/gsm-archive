@@ -1,0 +1,118 @@
+direction,id,date,flight_number,at,field,from,to
+arrivals,226151,2026-12-31,QSM1240,2026-12-31T09:42:30+03:30,actual,,2026-12-31T09:33:27
+arrivals,226151,2026-12-31,QSM1240,2026-12-31T09:42:30+03:30,dispatch_status_en,On Time,Arrived
+arrivals,226151,2026-12-31,QSM1240,2026-12-31T09:42:30+03:30,dispatch_status_fa,به موقع,به زمين نشست
+arrivals,226151,2026-12-31,QSM1240,2026-12-31T09:42:30+03:30,board_status_en,On Time,Landed
+arrivals,226151,2026-12-31,QSM1240,2026-12-31T09:42:30+03:30,board_status_fa,به موقع,به زمين نشست
+arrivals,226153,2026-12-31,ISP1812,2026-12-31T12:13:01+03:30,actual,,2026-12-31T11:57:24
+arrivals,226153,2026-12-31,ISP1812,2026-12-31T12:13:01+03:30,dispatch_status_en,On Time,Arrived
+arrivals,226153,2026-12-31,ISP1812,2026-12-31T12:13:01+03:30,dispatch_status_fa,به موقع,به زمين نشست
+arrivals,226153,2026-12-31,ISP1812,2026-12-31T12:13:01+03:30,board_status_en,On Time,Landed
+arrivals,226153,2026-12-31,ISP1812,2026-12-31T12:13:01+03:30,board_status_fa,به موقع,به زمين نشست
+departures,226152,2026-12-31,QSM1241,2026-12-31T08:42:32+03:30,dispatch_status_en,On Time,Check in Counter
+departures,226152,2026-12-31,QSM1241,2026-12-31T08:42:32+03:30,dispatch_status_fa,به موقع,مراجعه به کانتر
+departures,226152,2026-12-31,QSM1241,2026-12-31T08:42:32+03:30,board_status_en,On Time,Check in Counter
+departures,226152,2026-12-31,QSM1241,2026-12-31T08:42:32+03:30,board_status_fa,به موقع,مراجعه به کانتر
+departures,226152,2026-12-31,QSM1241,2026-12-31T09:42:30+03:30,dispatch_status_en,Check in Counter,Wait for transit
+departures,226152,2026-12-31,QSM1241,2026-12-31T09:42:30+03:30,dispatch_status_fa,مراجعه به کانتر,انجام امور بازرسي
+departures,226152,2026-12-31,QSM1241,2026-12-31T09:42:30+03:30,board_status_en,Check in Counter,Wait for transit
+departures,226152,2026-12-31,QSM1241,2026-12-31T09:42:30+03:30,board_status_fa,مراجعه به کانتر,انجام امور بازرسي
+departures,226152,2026-12-31,QSM1241,2026-12-31T10:12:38+03:30,dispatch_status_en,Wait for transit,Boarding
+departures,226152,2026-12-31,QSM1241,2026-12-31T10:12:38+03:30,dispatch_status_fa,انجام امور بازرسي,در حال مسافرگيري
+departures,226152,2026-12-31,QSM1241,2026-12-31T10:12:38+03:30,board_status_en,Wait for transit,Boarding
+departures,226152,2026-12-31,QSM1241,2026-12-31T10:12:38+03:30,board_status_fa,انجام امور بازرسي,در حال مسافرگيري
+departures,226152,2026-12-31,QSM1241,2026-12-31T10:42:34+03:30,actual,,2026-12-31T10:32:42
+departures,226152,2026-12-31,QSM1241,2026-12-31T10:42:34+03:30,dispatch_status_en,Boarding,Departed
+departures,226152,2026-12-31,QSM1241,2026-12-31T10:42:34+03:30,dispatch_status_fa,در حال مسافرگيري,پرواز کرد
+departures,226152,2026-12-31,QSM1241,2026-12-31T10:42:34+03:30,board_status_en,Boarding,Departed
+departures,226152,2026-12-31,QSM1241,2026-12-31T10:42:34+03:30,board_status_fa,در حال مسافرگيري,پرواز کرد
+departures,226154,2026-12-31,ISP1813,2026-12-31T11:22:35+03:30,dispatch_status_en,On Time,Check in Counter
+departures,226154,2026-12-31,ISP1813,2026-12-31T11:22:35+03:30,dispatch_status_fa,به موقع,مراجعه به کانتر
+departures,226154,2026-12-31,ISP1813,2026-12-31T11:22:35+03:30,board_status_en,On Time,Check in Counter
+departures,226154,2026-12-31,ISP1813,2026-12-31T11:22:35+03:30,board_status_fa,به موقع,مراجعه به کانتر
+departures,226154,2026-12-31,ISP1813,2026-12-31T12:13:01+03:30,dispatch_status_en,Check in Counter,Wait for transit
+departures,226154,2026-12-31,ISP1813,2026-12-31T12:13:01+03:30,dispatch_status_fa,مراجعه به کانتر,انجام امور بازرسي
+departures,226154,2026-12-31,ISP1813,2026-12-31T12:13:01+03:30,board_status_en,Check in Counter,Wait for transit
+departures,226154,2026-12-31,ISP1813,2026-12-31T12:13:01+03:30,board_status_fa,مراجعه به کانتر,انجام امور بازرسي
+departures,226154,2026-12-31,ISP1813,2026-12-31T12:42:31+03:30,dispatch_status_en,Wait for transit,Boarding
+departures,226154,2026-12-31,ISP1813,2026-12-31T12:42:31+03:30,dispatch_status_fa,انجام امور بازرسي,در حال مسافرگيري
+departures,226154,2026-12-31,ISP1813,2026-12-31T12:42:31+03:30,board_status_en,Wait for transit,Boarding
+departures,226154,2026-12-31,ISP1813,2026-12-31T12:42:31+03:30,board_status_fa,انجام امور بازرسي,در حال مسافرگيري
+departures,226154,2026-12-31,ISP1813,2026-12-31T13:22:45+03:30,actual,,2026-12-31T13:07:45
+departures,226154,2026-12-31,ISP1813,2026-12-31T13:22:45+03:30,dispatch_status_en,Boarding,Departed
+departures,226154,2026-12-31,ISP1813,2026-12-31T13:22:45+03:30,dispatch_status_fa,در حال مسافرگيري,پرواز کرد
+departures,226154,2026-12-31,ISP1813,2026-12-31T13:22:45+03:30,board_status_en,Boarding,Departed
+departures,226154,2026-12-31,ISP1813,2026-12-31T13:22:45+03:30,board_status_fa,در حال مسافرگيري,پرواز کرد
+arrivals,226155,2027-01-01,PYA2370,2027-01-01T11:33:57+03:30,actual,,2027-01-01T11:12:15
+arrivals,226155,2027-01-01,PYA2370,2027-01-01T11:33:57+03:30,dispatch_status_en,On Time,Arrived
+arrivals,226155,2027-01-01,PYA2370,2027-01-01T11:33:57+03:30,dispatch_status_fa,به موقع,به زمين نشست
+arrivals,226155,2027-01-01,PYA2370,2027-01-01T11:33:57+03:30,board_status_en,On Time,Landed
+arrivals,226155,2027-01-01,PYA2370,2027-01-01T11:33:57+03:30,board_status_fa,به موقع,به زمين نشست
+arrivals,226155,2027-01-01,PYA2370,2027-01-01T15:52:00+03:30,actual,2027-01-01T11:12:15,2027-01-01T11:12:00
+arrivals,226159,2027-01-01,TBN6227,2027-01-01T12:43:33+03:30,dispatch_status_en,On Time,Delay(Arrival Delay)
+arrivals,226159,2027-01-01,TBN6227,2027-01-01T12:43:33+03:30,dispatch_status_fa,به موقع,تاخير در ورود
+arrivals,226159,2027-01-01,TBN6227,2027-01-01T12:43:33+03:30,board_status_en,On Time,Delay(Arrival Delay)
+arrivals,226159,2027-01-01,TBN6227,2027-01-01T12:43:33+03:30,board_status_fa,به موقع,تاخير در ورود
+arrivals,226159,2027-01-01,TBN6227,2027-01-01T16:03:28+03:30,actual,,2027-01-01T15:53:07
+arrivals,226159,2027-01-01,TBN6227,2027-01-01T16:03:28+03:30,dispatch_status_en,Delay(Arrival Delay),Arrived
+arrivals,226159,2027-01-01,TBN6227,2027-01-01T16:03:28+03:30,dispatch_status_fa,تاخير در ورود,به زمين نشست
+arrivals,226159,2027-01-01,TBN6227,2027-01-01T16:03:28+03:30,board_status_en,Delay(Arrival Delay),Landed
+arrivals,226159,2027-01-01,TBN6227,2027-01-01T16:03:28+03:30,board_status_fa,تاخير در ورود,به زمين نشست
+arrivals,226157,2027-01-01,QSM1240,2027-01-01T15:31:54+03:30,actual,,2027-01-01T15:23:11
+arrivals,226157,2027-01-01,QSM1240,2027-01-01T15:31:54+03:30,dispatch_status_en,On Time,Arrived
+arrivals,226157,2027-01-01,QSM1240,2027-01-01T15:31:54+03:30,dispatch_status_fa,به موقع,به زمين نشست
+arrivals,226157,2027-01-01,QSM1240,2027-01-01T15:31:54+03:30,board_status_en,On Time,Landed
+arrivals,226157,2027-01-01,QSM1240,2027-01-01T15:31:54+03:30,board_status_fa,به موقع,به زمين نشست
+arrivals,226157,2027-01-01,QSM1240,2027-01-01T15:52:00+03:30,actual,2027-01-01T15:23:11,2027-01-01T15:23:00
+departures,226156,2027-01-01,PYA2371,2027-01-01T11:13:49+03:30,dispatch_status_en,On Time,Check in Counter
+departures,226156,2027-01-01,PYA2371,2027-01-01T11:13:49+03:30,dispatch_status_fa,به موقع,مراجعه به کانتر
+departures,226156,2027-01-01,PYA2371,2027-01-01T11:13:49+03:30,board_status_en,On Time,Check in Counter
+departures,226156,2027-01-01,PYA2371,2027-01-01T11:13:49+03:30,board_status_fa,به موقع,مراجعه به کانتر
+departures,226156,2027-01-01,PYA2371,2027-01-01T11:33:57+03:30,dispatch_status_en,Check in Counter,Wait for transit
+departures,226156,2027-01-01,PYA2371,2027-01-01T11:33:57+03:30,dispatch_status_fa,مراجعه به کانتر,انجام امور بازرسي
+departures,226156,2027-01-01,PYA2371,2027-01-01T11:33:57+03:30,board_status_en,Check in Counter,Wait for transit
+departures,226156,2027-01-01,PYA2371,2027-01-01T11:33:57+03:30,board_status_fa,مراجعه به کانتر,انجام امور بازرسي
+departures,226156,2027-01-01,PYA2371,2027-01-01T12:33:36+03:30,actual,,2027-01-01T12:09:09
+departures,226156,2027-01-01,PYA2371,2027-01-01T12:33:36+03:30,dispatch_status_en,Wait for transit,Departed
+departures,226156,2027-01-01,PYA2371,2027-01-01T12:33:36+03:30,dispatch_status_fa,انجام امور بازرسي,پرواز کرد
+departures,226156,2027-01-01,PYA2371,2027-01-01T12:33:36+03:30,board_status_en,Wait for transit,Departed
+departures,226156,2027-01-01,PYA2371,2027-01-01T12:33:36+03:30,board_status_fa,انجام امور بازرسي,پرواز کرد
+departures,226156,2027-01-01,PYA2371,2027-01-01T15:52:00+03:30,actual,2027-01-01T12:09:09,2027-01-01T12:09:00
+departures,226160,2027-01-01,TBN6228,2027-01-01T12:43:33+03:30,dispatch_status_en,On Time,Delay(Wait For Annonce)
+departures,226160,2027-01-01,TBN6228,2027-01-01T12:43:33+03:30,dispatch_status_fa,به موقع,تاخير دارد ( منتظر اعلام )
+departures,226160,2027-01-01,TBN6228,2027-01-01T12:43:33+03:30,board_status_en,On Time,Delay(Wait For Annonce)
+departures,226160,2027-01-01,TBN6228,2027-01-01T12:43:33+03:30,board_status_fa,به موقع,تاخير دارد ( منتظر اعلام )
+departures,226160,2027-01-01,TBN6228,2027-01-01T14:33:33+03:30,dispatch_status_en,Delay(Wait For Annonce),Check in Counter
+departures,226160,2027-01-01,TBN6228,2027-01-01T14:33:33+03:30,dispatch_status_fa,تاخير دارد ( منتظر اعلام ),مراجعه به کانتر
+departures,226160,2027-01-01,TBN6228,2027-01-01T14:33:33+03:30,board_status_en,Delay(Wait For Annonce),Check in Counter
+departures,226160,2027-01-01,TBN6228,2027-01-01T14:33:33+03:30,board_status_fa,تاخير دارد ( منتظر اعلام ),مراجعه به کانتر
+departures,226160,2027-01-01,TBN6228,2027-01-01T15:43:33+03:30,dispatch_status_en,Check in Counter,Wait for transit
+departures,226160,2027-01-01,TBN6228,2027-01-01T15:43:33+03:30,dispatch_status_fa,مراجعه به کانتر,انجام امور بازرسي
+departures,226160,2027-01-01,TBN6228,2027-01-01T15:43:33+03:30,board_status_en,Check in Counter,Wait for transit
+departures,226160,2027-01-01,TBN6228,2027-01-01T15:43:33+03:30,board_status_fa,مراجعه به کانتر,انجام امور بازرسي
+departures,226160,2027-01-01,TBN6228,2027-01-01T16:33:33+03:30,dispatch_status_en,Wait for transit,Boarding
+departures,226160,2027-01-01,TBN6228,2027-01-01T16:33:33+03:30,dispatch_status_fa,انجام امور بازرسي,در حال مسافرگيري
+departures,226160,2027-01-01,TBN6228,2027-01-01T16:33:33+03:30,board_status_en,Wait for transit,Boarding
+departures,226160,2027-01-01,TBN6228,2027-01-01T16:33:33+03:30,board_status_fa,انجام امور بازرسي,در حال مسافرگيري
+departures,226160,2027-01-01,TBN6228,2027-01-01T16:53:29+03:30,actual,,2027-01-01T16:50:00
+departures,226160,2027-01-01,TBN6228,2027-01-01T16:53:29+03:30,dispatch_status_en,Boarding,Departed
+departures,226160,2027-01-01,TBN6228,2027-01-01T16:53:29+03:30,dispatch_status_fa,در حال مسافرگيري,پرواز کرد
+departures,226160,2027-01-01,TBN6228,2027-01-01T16:53:29+03:30,board_status_en,Boarding,Departed
+departures,226160,2027-01-01,TBN6228,2027-01-01T16:53:29+03:30,board_status_fa,در حال مسافرگيري,پرواز کرد
+departures,226158,2027-01-01,QSM1241,2027-01-01T14:23:51+03:30,dispatch_status_en,On Time,Check in Counter
+departures,226158,2027-01-01,QSM1241,2027-01-01T14:23:51+03:30,dispatch_status_fa,به موقع,مراجعه به کانتر
+departures,226158,2027-01-01,QSM1241,2027-01-01T14:23:51+03:30,board_status_en,On Time,Check in Counter
+departures,226158,2027-01-01,QSM1241,2027-01-01T14:23:51+03:30,board_status_fa,به موقع,مراجعه به کانتر
+departures,226158,2027-01-01,QSM1241,2027-01-01T15:13:37+03:30,dispatch_status_en,Check in Counter,Wait for transit
+departures,226158,2027-01-01,QSM1241,2027-01-01T15:13:37+03:30,dispatch_status_fa,مراجعه به کانتر,انجام امور بازرسي
+departures,226158,2027-01-01,QSM1241,2027-01-01T15:13:37+03:30,board_status_en,Check in Counter,Wait for transit
+departures,226158,2027-01-01,QSM1241,2027-01-01T15:13:37+03:30,board_status_fa,مراجعه به کانتر,انجام امور بازرسي
+departures,226158,2027-01-01,QSM1241,2027-01-01T16:03:28+03:30,dispatch_status_en,Wait for transit,Boarding
+departures,226158,2027-01-01,QSM1241,2027-01-01T16:03:28+03:30,dispatch_status_fa,انجام امور بازرسي,در حال مسافرگيري
+departures,226158,2027-01-01,QSM1241,2027-01-01T16:03:28+03:30,board_status_en,Wait for transit,Boarding
+departures,226158,2027-01-01,QSM1241,2027-01-01T16:03:28+03:30,board_status_fa,انجام امور بازرسي,در حال مسافرگيري
+departures,226158,2027-01-01,QSM1241,2027-01-01T16:21:57+03:30,actual,,2027-01-01T16:13:34
+departures,226158,2027-01-01,QSM1241,2027-01-01T16:21:57+03:30,dispatch_status_en,Boarding,Departed
+departures,226158,2027-01-01,QSM1241,2027-01-01T16:21:57+03:30,dispatch_status_fa,در حال مسافرگيري,پرواز کرد
+departures,226158,2027-01-01,QSM1241,2027-01-01T16:21:57+03:30,board_status_en,Boarding,Departed
+departures,226158,2027-01-01,QSM1241,2027-01-01T16:21:57+03:30,board_status_fa,در حال مسافرگيري,پرواز کرد
